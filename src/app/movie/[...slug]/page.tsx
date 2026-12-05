@@ -237,7 +237,7 @@ export default async function MoviePage({ params }: { params: { slug: string[] }
               </h2>
               <div className="aspect-video w-full overflow-hidden rounded-lg">
                 <iframe
-                  src={`https://hikke383ehr.com/play/${details.imdbId}`}
+                  src={`https://kldplayer.netlify.app/embed/movie/${details.imdbId}`}
                   title={`${details.title} Player`}
                   frameBorder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
